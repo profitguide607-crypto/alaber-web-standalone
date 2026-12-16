@@ -1,0 +1,28 @@
+# Render Blueprint — AlABER-Web-Standalone 3.1.1
+# انشره: Render → New → Blueprint → اختر هذا المستودع
+services:
+  - type: web
+    name: alaber-standalone-api
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: cd server && npm ci --no-audit --no-fund && npm run build
+    startCommand: cd server && npm start
+    healthCheckPath: /v1/health
+    envVars:
+      - key: APP_NAME
+        value: AlABER-Web-Standalone-3.1.1
+      - key: TENANT_MODE
+        value: single
+      - key: SQLITE_DATABASE_PATH
+        value: /opt/render/project/src/data/alaber-standalone.sqlite
+      - key: POSTGRES_DATABASE_URL
+        sync: false
+      - key: POSTGRES_SSL
+        value: "true"
+      - key: AUTH_JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false
+      - key: BOOTSTRAP_ADMIN_EMAIL
+        sync: false

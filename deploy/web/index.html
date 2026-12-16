@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta name="alaber-release" content="source">
+  <script>
+    // alaber-locale-guard: some hosts expose invalid BCP-47 values in
+    // navigator.languages (e.g. "en-US@posix"). The engine constructs
+    // Intl.Locale for each entry and an unhandled RangeError there
+    // ("Incorrect locale information provided") aborts web boot and leaves
+    // the splash stuck. Sanitize to valid tags before any app script runs;
+    // valid locales pass through untouched.
+    (function () {
+      var valid = function (t) {
+        if (typeof t !== 'string' || !t) return false;
+        try { new Intl.Locale(t); return true; } catch (_) { return false; }
+      };
+      var nav = window.navigator;
+      var langs = Array.prototype.slice.call(nav.languages || []).filter(valid);
+      if (!langs.length) langs = [valid(nav.language) ? nav.language : 'en'];
+      var lang = valid(nav.language) ? nav.language : langs[0];
+      try {
+        Object.defineProperty(nav, 'languages', { get: function () { return langs.slice(); }, configurable: true });
+        Object.defineProperty(nav, 'language', { get: function () { return lang; }, configurable: true });
+      } catch (_) { /* frozen navigator: valid values already, nothing to do */ }
+    })();
+  </script>
+  <base href="/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Yemen fast — منصة التجارة وإدارة الأعمال.">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Yemen fast">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <title>Yemen fast</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="preload" href="canvaskit/canvaskit.wasm" as="fetch" type="application/wasm" crossorigin>
+  <link rel="preload" href="main.dart.js" as="script">
+  <style>
+    html, body { margin:0; padding:0; height:100%; background:#0B1533;
+      font-family: "Noto Sans Arabic","Noto Sans Hebrew","Noto Kufi Arabic","Segoe MDL2",system-ui,-apple-system,"Segoe UI",sans-serif; }
+    /* Flutter applies RTL inside its widget tree. Its DOM coordinate host must
+       remain LTR so accessibility/input bounds match the painted controls. */
+    flutter-view { direction: ltr; }
+    /* Keep one-finger Flutter scrolling; allow native two-finger page zoom. */
+    flutter-view, flt-glass-pane, flt-semantics[role="group"] { touch-action: pinch-zoom !important; }
+    #alaber-splash { position:fixed; inset:0; display:flex; flex-direction:column;
+      align-items:center; justify-content:center; background:radial-gradient(circle at 50% 30%,#16224a 0%,#0B1533 70%);
+      color:#F2E4C3; z-index:99999; transition:opacity .45s ease; }
+    #alaber-splash .logo { font-size:34px; font-weight:800; letter-spacing:2px; color:#E8C77A; }
+    #alaber-splash .sub { margin-top:10px; font-size:13px; opacity:.75; }
+    #alaber-splash .bar { margin-top:26px; width:180px; height:4px; border-radius:99px; background:#26325c; overflow:hidden; }
+    #alaber-splash .bar > i { display:block; height:100%; width:35%; border-radius:99px; background:#E8C77A;
+      animation: alaber-slide 1.15s ease-in-out infinite; }
+    @keyframes alaber-slide { 0%{transform:translateX(-120%)} 100%{transform:translateX(320%)} }
+    #alaber-splash .err { margin-top:18px; max-width:320px; text-align:center; font-size:12px;
+      line-height:1.7; color:#FFC8C8; display:none; }
+    #alaber-splash.gone { opacity:0; pointer-events:none; }
+  </style>
+</head>
+<body>
+  <div id="alaber-splash">
+    <div class="logo">Yemen fast</div>
+    <div class="sub">جارٍ تهيئة التطبيق…</div>
+    <div class="bar"><i></i></div>
+    <div class="err" id="alaber-err"></div>
+  </div>
+  <script>
+    (function () {
+      var splash = document.getElementById('alaber-splash');
+      var errBox = document.getElementById('alaber-err');
+      var hidden = false;
+      // نسخة موقع الاستضافة السحابية فقط: أثناء التهيئة الطويلة يُخفى اسم
+      // التطبيق من شاشة الانتظار ويُكتفى بـ«جارٍ تهيئة التطبيق…» حتى لا
+      // يُحسب بطء الاستضافة على أنه مشكلة في التطبيق. نسخ الويب الأخرى
+      // (الأجهزة/النشر الذاتي) تبقى كما هي دون أي تغيير.
+      try {
+        var host = window.location.hostname || '';
+        if (host.indexOf('onrender.com') !== -1) {
+          var logo = splash && splash.querySelector('.logo');
+          if (logo && logo.parentNode) logo.parentNode.removeChild(logo);
+          document.title = 'جارٍ تهيئة التطبيق…';
+        }
+      } catch (_) { /* لا شيء: الشاشة تبقى كاملة */ }
+      function hide() {
+        if (hidden || !splash) return;
+        hidden = true;
+        splash.classList.add('gone');
+        setTimeout(function () { if (splash && splash.parentNode) splash.parentNode.removeChild(splash); }, 600);
+      }
+      window.addEventListener('flutter-first-frame', hide, { once: true });
+      var poll = setInterval(function () {
+        if (document.querySelector('flt-glass-pane, flutter-view, canvas')) { hide(); clearInterval(poll); }
+      }, 400);
+      setTimeout(function () { clearInterval(poll); }, 90000);
+      window.addEventListener('error', function () {
+        if (errBox && !hidden) { errBox.style.display = 'block'; errBox.textContent = 'تعذر تشغيل التطبيق. تحقق من الاتصال ثم أعد المحاولة.'; }
+      });
+      setTimeout(function () {
+        if (!hidden && errBox) {
+          errBox.style.display = 'block';
+          errBox.textContent = 'التحميل يستغرق وقتاً أطول من المعتاد. تحقق من الاتصال ثم أعد تحميل الصفحة.';
+        }
+      }, 40000);
+    })();
+  </script>
+  <script src="alaber_identity.js"></script>
+  <script src="alaber_startup.js?v=source"></script>
+</body>
+</html>

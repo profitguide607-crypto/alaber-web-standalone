@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "artifact": "alaber-server-b56.zip",
+  "version": "3.1.0+56",
+  "source_commit": "c8379a634f26941a0dda6cc07bc1aadde73ecff9",
+  "sha256": "fcc85c7cc80a593d9b3fc3d336b0d4fb4550a46405a76b96deec56c825d0e52d",
+  "compressed_bytes": 1042267,
+  "entry_count": 478,
+  "uncompressed_bytes": 3220706,
+  "runtime_requirement": "Node.js >=22.13.0 with node:sqlite and locked production dependencies",
+  "runtime_included": false,
+  "production_dependencies_included": false,
+  "automatic_host_ready": false,
+  "production_ready": false,
+  "artifact_origin": "https://github.com/worldtoday2026-coder/alaberphbgen27.9.2026/releases/download/alaber-r23-b56/AlABER-Standalone-Node-Server-b56.zip",
+  "license_audit_complete": false
+}

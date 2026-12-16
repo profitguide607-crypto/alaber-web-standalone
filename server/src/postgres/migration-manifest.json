@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "source": "server/src/migrations",
+  "migrations": [
+    {
+      "ordinal": 1,
+      "id": "001_identity",
+      "sourceSha256": "3a1d17995addae8c5572df9debcb802085794f47de1a64d0a7147bda107829e4"
+    },
+    {
+      "ordinal": 2,
+      "id": "002_catalog",
+      "sourceSha256": "3186403332c490feeb0483f6cd6ac288b11b25f4097f7305fdc782446bbce257"
+    },
+    {
+      "ordinal": 3,
+      "id": "003_commerce",
+      "sourceSha256": "30583773151dee73fd827ed0ab98b492c6f98a78f73272aa1cd1bf1491dc44a5"
+    },
+    {
+      "ordinal": 4,
+      "id": "004_sessions",
+      "sourceSha256": "1cc2910d662695abf08b8b04532ac175e07b3208f011b97eca2fdb6fde38dce6"
+    },
+    {
+      "ordinal": 5,
+      "id": "005_order_read_permission",
+      "sourceSha256": "0b6e5c3c27600bc7b42fac61c1b4665517e50240dc646c9e67ce262ebb91a1ef"
+    },
+    {
+      "ordinal": 6,
+      "id": "006_login_throttling",
+      "sourceSha256": "35c668aee0e137c57ccc2f0b399a4ec23daf28bd0b11bd8fe70614c00e8ed423"
+    },
+    {
+      "ordinal": 7,
+      "id": "007_refresh_families",
+      "sourceSha256": "c545e71b02e637df1f43352e798c0c88e3f1e07ae9e64e88e0a556142ad1628d"
+    },
+    {
+      "ordinal": 8,
+      "id": "008_single_default_price_list",
+      "sourceSha256": "b1dcc8f70331cf965445e61a2cd116f5ef8b932909dda4d693e6d2f3668241fb"
+    },
+    {
+      "ordinal": 9,
+      "id": "009_companies_accounts",
+      "sourceSha256": "b19de3a461da43443705c2cc61c28c2ea035be6260ea320ef2f5dd10c2176991"
+    },
+    {
+      "ordinal": 10,
+      "id": "010_warehouse_inventory",
+      "sourceSha256": "5fe69b9706828d15a5c2c4d5d1b76e473bd977679c57561b431bdee97e33b95d"
+    },
+    {
+      "ordinal": 11,
+      "id": "011_double_entry",
+      "sourceSha256": "91649503d31154540430c35b322ca6d0153dd9e9356bbe3f477fd3975fea67c2"
+    },
+    {
+      "ordinal": 12,
+      "id": "012_sales_invoices",
+      "sourceSha256": "56e49c3dd627af8bebe982406ba156b2f600d816bc38aae093e60640f133f09e"
+    },
+    {
+      "ordinal": 13,
+      "id": "013_guest_sessions",
+      "sourceSha256": "8875959203597c1fc495c20494c6a6ad7e40a9dc70ab227622155181819095d3"
+    },
+    {
+      "ordinal": 14,
+      "id": "014_inventory_ledger",
+      "sourceSha256": "b9e4f99f39d63d5b7483c788a60f3460845bf48b6dfd233db9fca19d6a75761b"
+    },
+    {
+      "ordinal": 15,
+      "id": "015_inventory_period_returns",
+      "sourceSha256": "8dc56f27e2cfceb7d792e684ead78bb12310dde63b46daa1db53e813d99dfa7f"
+    },
+    {
+      "ordinal": 16,
+      "id": "016_company_product_prices",
+      "sourceSha256": "b28b5f4547cb2da42690ff06d1ad8bf855442e7dea995eb48a04d4b78600449b"
+    },
+    {
+      "ordinal": 17,
+      "id": "017_multi_currency",
+      "sourceSha256": "3c08e05233bc0bac84899241ea9ea9f5d997ae774ff031355151bb6766e44ee8"
+    },
+    {
+      "ordinal": 18,
+      "id": "018_cost_centers",
+      "sourceSha256": "008230198fe41eb5b1cdd526b1f302e9e07c4aa5d430a73f31ac22b7adc150a7"
+    },
+    {
+      "ordinal": 19,
+      "id": "019_catalog_images",
+      "sourceSha256": "748bc12c6b231e5bbfbc3299bf7dd3af455a1615f96a7cbb5cb6b55579a92a03"
+    },
+    {
+      "ordinal": 20,
+      "id": "020_marketplace_sourcing",
+      "sourceSha256": "02dc57bbee972f9c7af7de2d73e781a3c483772c608985875550c766724b5529"
+    },
+    {
+      "ordinal": 21,
+      "id": "021_marketplace_offer_engine",
+      "sourceSha256": "a9656b8b7d77f002237081029d163cd05ca15411006458137c7eced8a731c3d3"
+    },
+    {
+      "ordinal": 22,
+      "id": "022_order_offer_application",
+      "sourceSha256": "f63323124d13baf04168def9f0eadf095ee80d951832ee8c1e73539006a08353"
+    },
+    {
+      "ordinal": 23,
+      "id": "023_commission_engine",
+      "sourceSha256": "b6d6ffbb59fb1d4259d8662d99ba2f0c2be56ee6a722e7404c48352f3bb8ef4d"
+    },
+    {
+      "ordinal": 24,
+      "id": "024_purchase_receipts_lots",
+      "sourceSha256": "5c49d0678b77e543d9c8f85fe248fae62d91da5d1ef9c7a3a5da330e8a65a222"
+    },
+    {
+      "ordinal": 25,
+      "id": "025_purchase_order_approvals",
+      "sourceSha256": "3181b353722ec13f8765375b4fcfec114c07126bcd938348b16782a92a67b235"
+    },
+    {
+      "ordinal": 26,
+      "id": "026_purchase_receipt_variances",
+      "sourceSha256": "3907bf5317b62f560f556378341000b9d5665d6cfff5fa3acb057787b6a8998e"
+    },
+    {
+      "ordinal": 27,
+      "id": "027_purchase_returns",
+      "sourceSha256": "7e00cffd44707d83ed6af183e8fdd132a45d2c455ba3cac0deff53849d187e6e"
+    },
+    {
+      "ordinal": 28,
+      "id": "028_supplier_payments",
+      "sourceSha256": "a19a6c4a127a33500fd3671fc5985b7eecb54ce0658fa1f45d1876bddc9b5e76"
+    },
+    {
+      "ordinal": 29,
+      "id": "029_external_connectors",
+      "sourceSha256": "75db804135b2a1136d213379b06fc1898457a4c84103e45af133d01701a70f08"
+    },
+    {
+      "ordinal": 30,
+      "id": "030_bank_accounts",
+      "sourceSha256": "b29e72533c0199994dba67f7e08be0d46cc87d6d378665e3c79c635b83cf8128"
+    },
+    {
+      "ordinal": 31,
+      "id": "031_alaber_connect",
+      "sourceSha256": "82cf35913d9853ac620f768e15778c9229df5571aaf8bb39c55f5055010c5392"
+    },
+    {
+      "ordinal": 32,
+      "id": "032_alaber_connect_schema",
+      "sourceSha256": "4575abb56f72404f4fa2cb5f7be0974298190a29b8441ac0780c497ea18383bf"
+    },
+    {
+      "ordinal": 33,
+      "id": "033_company_scoped_roles",
+      "sourceSha256": "6b79f7be989615b55d5a22f3b7b34c8f41f47d4fa139c9d6cc6d1e19ce1264c2"
+    },
+    {
+      "ordinal": 34,
+      "id": "034_manual_shipments",
+      "sourceSha256": "5aed52b7f3cb7a92cf23cdcd372da060617df46fd1fc06ca9d31a75770f786eb"
+    },
+    {
+      "ordinal": 35,
+      "id": "035_sync_transport",
+      "sourceSha256": "74dc784f97aef9a7a2cf2c89ff500672d6806401e78884f75e93cd28cdab726b"
+    },
+    {
+      "ordinal": 36,
+      "id": "036_sync_company_scope",
+      "sourceSha256": "ddde6736b8b72021208d14cd4e24d893b9c1450cbcc8326523c0c28ad29b03bd"
+    },
+    {
+      "ordinal": 37,
+      "id": "037_program_devices",
+      "sourceSha256": "38f4db7791857e048bae287fd36ffafba398d7acbdc4a6d1c1552653dfc8a9bc"
+    },
+    {
+      "ordinal": 38,
+      "id": "038_company_profile",
+      "sourceSha256": "74a6c93b8157b7bc36f7fa3ee470bb4d98dba73a19f78662aef3f0999bb5106c"
+    },
+    {
+      "ordinal": 39,
+      "id": "039_catalog_identifiers",
+      "sourceSha256": "97516148b91dd70cbca322967a8729b0474fc9bf11e9298be62711c56b4ac463"
+    },
+    {
+      "ordinal": 40,
+      "id": "040_manual_sales_source",
+      "sourceSha256": "9697b127490fc16277893a724e1c20b819215bc5e8f9f3aecc17a8fdc855f059"
+    },
+    {
+      "ordinal": 41,
+      "id": "041_yer_currency",
+      "sourceSha256": "748f2b39fb41000957706cdfa4d5d72341e58e0698d07a09374eb7d289c6032d"
+    },
+    {
+      "ordinal": 42,
+      "id": "042_clear_catalog_prices",
+      "sourceSha256": "9bbfca284fd2ca54d128bb9237dc636229412aaebe3fe528c28f89b7f47cf03a"
+    },
+    {
+      "ordinal": 43,
+      "id": "043_tax_policy_engine",
+      "sourceSha256": "58feead24da9ccf352cbb122ee4d6347da802ce7a283db702eb529efb54892db"
+    },
+    {
+      "ordinal": 44,
+      "id": "044_tax_posting_documents",
+      "sourceSha256": "1d4d5ddd9d4fdf6199700e0fd2f02d032194087cdc8b7338be404ce7e0b8377e"
+    },
+    {
+      "ordinal": 45,
+      "id": "045_security_hardening",
+      "sourceSha256": "9dd3161ccf858b6f7c6dc0f1c9c1a396fc390070e1af6662371c25a0e8fe24dc"
+    },
+    {
+      "ordinal": 46,
+      "id": "046_tax_policy_versions",
+      "sourceSha256": "dd4059e7cbab4891bade59a7388f5c00ed445969f6ca0f4cbfcb338f596b2ab7"
+    },
+    {
+      "ordinal": 47,
+      "id": "047_sync_entity_locks",
+      "sourceSha256": "78c387ae24c036876a26a275959a572341c5d8eae1f0f118a360a09f7b0299ca"
+    },
+    {
+      "ordinal": 48,
+      "id": "048_generic_company_labels",
+      "sourceSha256": "0daca4c998e7e4aff600b33209518879ba3b022d5c6b8636780bf60e40d39b2f"
+    },
+    {
+      "ordinal": 49,
+      "id": "049_company_scoped_customer_accounts",
+      "sourceSha256": "13b5aa47f12d740732cd35299054e7c3ea50bbc9dd02ecb3bc4c3f6d9fa5d8da"
+    },
+    {
+      "ordinal": 50,
+      "id": "050_customer_payments",
+      "sourceSha256": "497b57ef5b8ea6727ba451ae18878f9c53fd183e5468693bd6a969492ded5821"
+    },
+    {
+      "ordinal": 51,
+      "id": "051_notifications",
+      "sourceSha256": "c82b7530197838c776f920f51100b4b889cbb1c7aa48039f41cc7be5e335a5ac"
+    },
+    {
+      "ordinal": 52,
+      "id": "052_wallet_accounts",
+      "sourceSha256": "9a4e88d64e4f97055426bcce1ead40ff3542778729b517cf364c8e66543abc8e"
+    },
+    {
+      "ordinal": 53,
+      "id": "053_payment_intents",
+      "sourceSha256": "35344f58acebdec3c3d78d81cec0af86dd24f692841d0fb119c567486d6e20b1"
+    },
+    {
+      "ordinal": 54,
+      "id": "054_multi_currency_accounts",
+      "sourceSha256": "0db023365747243fe00db88f9f077eb91a8adc32737b1a2c17273f5015c3b314"
+    },
+    {
+      "ordinal": 55,
+      "id": "055_notification_outbox",
+      "sourceSha256": "7b32cde4d13ca956ff08bddf4ce92c47130bff56d1e5656f6869cf77cc22f5ed"
+    },
+    {
+      "ordinal": 56,
+      "id": "056_invoice_tax_reconciliation",
+      "sourceSha256": "39fec0ad48688890c8aab39c5781cda3262cbbeb751a403a42d8dcb62e5246d1"
+    },
+    {
+      "ordinal": 57,
+      "id": "057_invoice_settlement_method",
+      "sourceSha256": "aafc461462d2bad5057574adf6fd86af45a3267ec4a65229281944a257a335d4"
+    },
+    {
+      "ordinal": 58,
+      "id": "058_screen_permissions",
+      "sourceSha256": "b114c6b54ce3ac8921c306e187365f442ba08ebbd4fbf67363be78e19cdf795d"
+    },
+    {
+      "ordinal": 59,
+      "id": "059_catalog_album_and_types",
+      "sourceSha256": "8b07da1617430a30d27427f9473fa8d8aa821a701e6898d3a2bcd7161e2566ca"
+    },
+    {
+      "ordinal": 60,
+      "id": "060_customer_whatsapp_registration",
+      "sourceSha256": "f30088988cb667ee357f890ebe93537bc08969674cbc85783157f019e67f9d8e"
+    },
+    {
+      "ordinal": 61,
+      "id": "061_delivery_and_shipments",
+      "sourceSha256": "4bb4e44f8efdd2ef549842b42b4955e2f08fea6c9147fc8efbc7ea5de66eb632"
+    },
+    {
+      "ordinal": 62,
+      "id": "062_customer_receipts",
+      "sourceSha256": "32393b4267e3e472f4afa8f164ee85eac9b5a1c49810bc3562bcae325164ccaa"
+    },
+    {
+      "ordinal": 63,
+      "id": "063_account_contact_aliases",
+      "sourceSha256": "e8fe3f62a040e55a1bd3e4992f006a16c4ff7ef5da4b2b38ab60bb395fa18079"
+    },
+    {
+      "ordinal": 64,
+      "id": "064_delivery_checkout_contract",
+      "sourceSha256": "cb8c12f73662bc49c01ea21b4f2864b805ad102176e7e8429a0a8ad380bf1d72"
+    },
+    {
+      "ordinal": 65,
+      "id": "065_aftercare_settlement",
+      "sourceSha256": "fcdf63803bb7d9001c4b573610714188e8e7042b938ad01a178d23905118cc58"
+    },
+    {
+      "ordinal": 66,
+      "id": "066_command_decisions",
+      "sourceSha256": "fee23c842f15e4f653a6e5921e6a55608c93ca8ff9106eb98d31e602163b2801"
+    },
+    {
+      "ordinal": 67,
+      "id": "067_commercial_policy",
+      "sourceSha256": "ffce0c912cfc8a0f0f97da159c80efbd2890f5a8811c72c231dc00b79d3a40d9"
+    },
+    {
+      "ordinal": 68,
+      "id": "068_payment_destination_profiles",
+      "sourceSha256": "784d3fd9b0096600aa6c65113192762ac24897e9f7c9d28a89dc8b7f14dc5295"
+    },
+    {
+      "ordinal": 69,
+      "id": "069_company_storefront",
+      "sourceSha256": "09a84178b65a8dc6977f53c0e45363a010252787072e754df6b3395180ec717a"
+    },
+    {
+      "ordinal": 70,
+      "id": "070_native_messaging",
+      "sourceSha256": "f825b0274f569cc94bc0ee7c5bc96cc92febb0ab15a775d5c7e6ec628786b2fb"
+    },
+    {
+      "ordinal": 71,
+      "id": "071_chat_engine",
+      "sourceSha256": "d23b491529cf84542833dc0ec6ea643b22a7354dca3ba87fced394b986a41179"
+    },
+    {
+      "ordinal": 72,
+      "id": "072_chat_local",
+      "sourceSha256": "54588854c2b8b1be268c51f611a78c62fb28e562e52950c2b3827fe5fa160c91"
+    },
+    {
+      "ordinal": 73,
+      "id": "073_assistant_screen_permissions",
+      "sourceSha256": "15c07076e3c06c9de80313d7c643e2c64f09b4c2d28bb523c953f194aa29dbf4"
+    },
+    {
+      "ordinal": 74,
+      "id": "074_assistant_assignable_roles",
+      "sourceSha256": "87af5fb0adf1da94e501fcf01e1780f68f1219a1fbf1696ac3e848b871f36c9b"
+    },
+    {
+      "ordinal": 75,
+      "id": "075_customer_return_intake",
+      "sourceSha256": "bd70593af2f02343739aa7d1db7e9892e91780c9e91011e6f86c3b6b8f2e47ef"
+    },
+    {
+      "ordinal": 76,
+      "id": "076_device_pairing",
+      "sourceSha256": "8c1dac088f7bab4c3a8d6a8c0c41b6cdb68e3ff3d8cce31bc527634451f1a172"
+    },
+    {
+      "ordinal": 77,
+      "id": "077_guest_account_links",
+      "sourceSha256": "8bb5c1e5d7426957d3a074675786240cc72035bcfc7e864fa523317859ed0e52"
+    },
+    {
+      "ordinal": 78,
+      "id": "078_native_identity_import",
+      "sourceSha256": "42cc2a3bcad74265f33d87ed83b68abffdab17c6ab45afb750c251ae75d364c2"
+    },
+    {
+      "ordinal": 79,
+      "id": "079_native_definition_import",
+      "sourceSha256": "ab78d782f78f413ccae8ba629fefe65b800e68ab1e34cdc0d5b0deace62c0686"
+    },
+    {
+      "ordinal": 80,
+      "id": "080_native_permission_import",
+      "sourceSha256": "4243458a3d94107703821d0c97916ac55dfb5b142654fa0fe1c29d2ae4d9e0da"
+    },
+    {
+      "ordinal": 81,
+      "id": "081_native_permission_reconciliation",
+      "sourceSha256": "46d3abf1f8aa67c9cef7d4286a986775b3141c14beb77027e8e4bc5103e4fc24"
+    },
+    {
+      "ordinal": 82,
+      "id": "082_native_identity_reconciliation",
+      "sourceSha256": "4d0070779e0cf869d09a354e3a679659e72c5111e2a2b320c425b5fa9843337a"
+    },
+    {
+      "ordinal": 83,
+      "id": "083_native_definition_reconciliation",
+      "sourceSha256": "29c8d3c0452e7b545255f70b96a26019e9d1a9052ad318e59758f306c2033dfd"
+    },
+    {
+      "ordinal": 84,
+      "id": "084_return_refund_link",
+      "sourceSha256": "959260b27bbdc9046c99a1c9a862b5ebf64731cedb663e3f9043fa3adba72a09"
+    }
+  ]
+}
